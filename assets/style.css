@@ -1,0 +1,18 @@
+body {
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #2563eb;
+}
+
+table th {
+  background: #2563eb;
+  color: white;
+  padding: 8px;
+}
+
+table td {
+  padding: 6px;
+}

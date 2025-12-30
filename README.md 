@@ -1,0 +1,47 @@
+# 🎓 Student Performance Dashboard
+
+An interactive data visualization dashboard built with **Python, Dash, and Plotly** to explore and analyze student academic performance.
+
+This project demonstrates my skills in:
+- Data analysis
+- Data visualization
+- Dashboard development
+- Deploying Python web apps
+
+---
+
+## 🚀 Live Demo
+🔗 **Live App:** (add your hosted link here after deployment)
+
+---
+
+## 📊 Dataset
+The dashboard uses the **Student Performance in Exams** dataset, which includes:
+- Gender
+- Parental level of education
+- Test preparation course
+- Math, Reading, and Writing scores
+
+Source: Kaggle – Student Performance Dataset
+
+---
+
+## 🛠️ Technologies Used
+- **Python**
+- **Dash**
+- **Plotly**
+- **Pandas**
+- **HTML/CSS (via Dash components)**
+
+---
+
+## ✨ Features
+- Filter students by gender
+- Interactive bar and pie charts
+- Dynamic data table
+- Clean and responsive UI
+- Ready for deployment and portfolio use
+
+---
+
+## 📂 Project Structure
